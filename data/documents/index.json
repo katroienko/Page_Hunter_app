@@ -1,0 +1,432 @@
+{
+  "99757843-e19b-4357-870c-96c9d9532a3c": {
+    "doc_id": "99757843-e19b-4357-870c-96c9d9532a3c",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T13:20:44.789371",
+    "metadata": {
+      "source_file": "uploads\\99757843-e19b-4357-870c-96c9d9532a3c_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\99757843-e19b-4357-870c-96c9d9532a3c.json"
+  },
+  "55587fcf-45bb-46f8-899b-dd3f7c1b57d0": {
+    "doc_id": "55587fcf-45bb-46f8-899b-dd3f7c1b57d0",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T13:23:17.077141",
+    "metadata": {
+      "source_file": "uploads\\55587fcf-45bb-46f8-899b-dd3f7c1b57d0_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\55587fcf-45bb-46f8-899b-dd3f7c1b57d0.json"
+  },
+  "07d3dc4d-f136-4915-93a3-725c7a8ab55f": {
+    "doc_id": "07d3dc4d-f136-4915-93a3-725c7a8ab55f",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:11:48.003796",
+    "metadata": {
+      "source_file": "uploads\\07d3dc4d-f136-4915-93a3-725c7a8ab55f_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\07d3dc4d-f136-4915-93a3-725c7a8ab55f.json"
+  },
+  "bfee33ae-0e4a-496b-93d7-6bae3d4512a0": {
+    "doc_id": "bfee33ae-0e4a-496b-93d7-6bae3d4512a0",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:12:56.258207",
+    "metadata": {
+      "source_file": "uploads\\bfee33ae-0e4a-496b-93d7-6bae3d4512a0_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\bfee33ae-0e4a-496b-93d7-6bae3d4512a0.json"
+  },
+  "37ea7bb5-e306-449f-9724-809ae0203484": {
+    "doc_id": "37ea7bb5-e306-449f-9724-809ae0203484",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:25:16.187292",
+    "metadata": {
+      "source_file": "uploads\\37ea7bb5-e306-449f-9724-809ae0203484_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\37ea7bb5-e306-449f-9724-809ae0203484.json"
+  },
+  "fc1747c1-b6ea-4c0d-9a3b-c3955e792371": {
+    "doc_id": "fc1747c1-b6ea-4c0d-9a3b-c3955e792371",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:30:24.283966",
+    "metadata": {
+      "source_file": "uploads\\fc1747c1-b6ea-4c0d-9a3b-c3955e792371_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\fc1747c1-b6ea-4c0d-9a3b-c3955e792371.json"
+  },
+  "7dd67474-b325-496f-8abe-8f5a7943357a": {
+    "doc_id": "7dd67474-b325-496f-8abe-8f5a7943357a",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:30:41.658306",
+    "metadata": {
+      "source_file": "uploads\\7dd67474-b325-496f-8abe-8f5a7943357a_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\7dd67474-b325-496f-8abe-8f5a7943357a.json"
+  },
+  "adae48d8-301b-49a8-ad1b-ba0af5c24b6b": {
+    "doc_id": "adae48d8-301b-49a8-ad1b-ba0af5c24b6b",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:35:22.952759",
+    "metadata": {
+      "source_file": "uploads\\adae48d8-301b-49a8-ad1b-ba0af5c24b6b_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\adae48d8-301b-49a8-ad1b-ba0af5c24b6b.json"
+  },
+  "e49c5d88-d9a6-44ac-b81f-26caab4502f9": {
+    "doc_id": "e49c5d88-d9a6-44ac-b81f-26caab4502f9",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:39:52.882360",
+    "metadata": {
+      "source_file": "uploads\\e49c5d88-d9a6-44ac-b81f-26caab4502f9_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\e49c5d88-d9a6-44ac-b81f-26caab4502f9.json"
+  },
+  "64a9af9d-03c5-4207-b47a-113431f6355d": {
+    "doc_id": "64a9af9d-03c5-4207-b47a-113431f6355d",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:42:13.086862",
+    "metadata": {
+      "source_file": "uploads\\64a9af9d-03c5-4207-b47a-113431f6355d_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\64a9af9d-03c5-4207-b47a-113431f6355d.json"
+  },
+  "f0fde9f6-0ba9-4bf0-b766-ad99b28b42ce": {
+    "doc_id": "f0fde9f6-0ba9-4bf0-b766-ad99b28b42ce",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:46:25.882244",
+    "metadata": {
+      "source_file": "uploads\\f0fde9f6-0ba9-4bf0-b766-ad99b28b42ce_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\f0fde9f6-0ba9-4bf0-b766-ad99b28b42ce.json"
+  },
+  "b5671e59-a775-4211-baa4-371d10e56953": {
+    "doc_id": "b5671e59-a775-4211-baa4-371d10e56953",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T14:48:58.863046",
+    "metadata": {
+      "source_file": "uploads\\b5671e59-a775-4211-baa4-371d10e56953_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\b5671e59-a775-4211-baa4-371d10e56953.json"
+  },
+  "a439517d-e2bc-4050-81d8-9488f24471a6": {
+    "doc_id": "a439517d-e2bc-4050-81d8-9488f24471a6",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T15:08:03.716870",
+    "metadata": {
+      "source_file": "uploads\\a439517d-e2bc-4050-81d8-9488f24471a6_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\a439517d-e2bc-4050-81d8-9488f24471a6.json"
+  },
+  "b3c119ed-a575-401f-bbc9-1876393e3d42": {
+    "doc_id": "b3c119ed-a575-401f-bbc9-1876393e3d42",
+    "num_chunks": 16,
+    "num_pages": 6,
+    "added_at": "2025-10-02T15:13:34.082268",
+    "metadata": {
+      "source_file": "uploads\\b3c119ed-a575-401f-bbc9-1876393e3d42_Employment_Agreement_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\b3c119ed-a575-401f-bbc9-1876393e3d42.json"
+  },
+  "58ca518d-3051-42c8-ba7d-d8d2a3dc6bce": {
+    "doc_id": "58ca518d-3051-42c8-ba7d-d8d2a3dc6bce",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T15:30:20.244337",
+    "metadata": {
+      "source_file": "uploads\\58ca518d-3051-42c8-ba7d-d8d2a3dc6bce_Property_Insurance_Policy_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\58ca518d-3051-42c8-ba7d-d8d2a3dc6bce.json"
+  },
+  "edc0b71c-4678-4e06-b3cd-36c5c4f8f471": {
+    "doc_id": "edc0b71c-4678-4e06-b3cd-36c5c4f8f471",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T15:34:01.322763",
+    "metadata": {
+      "source_file": "uploads\\edc0b71c-4678-4e06-b3cd-36c5c4f8f471_Property_Insurance_Policy_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\edc0b71c-4678-4e06-b3cd-36c5c4f8f471.json"
+  },
+  "d6d12485-4a22-4067-8f20-fa64a04c7eac": {
+    "doc_id": "d6d12485-4a22-4067-8f20-fa64a04c7eac",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T15:48:34.999316",
+    "metadata": {
+      "source_file": "uploads\\d6d12485-4a22-4067-8f20-fa64a04c7eac_Property_Insurance_Policy_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\d6d12485-4a22-4067-8f20-fa64a04c7eac.json"
+  },
+  "30916ae5-2d18-407f-98d9-3269169645dc": {
+    "doc_id": "30916ae5-2d18-407f-98d9-3269169645dc",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T15:49:10.550269",
+    "metadata": {
+      "source_file": "uploads\\30916ae5-2d18-407f-98d9-3269169645dc_Property_Insurance_Policy_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\30916ae5-2d18-407f-98d9-3269169645dc.json"
+  },
+  "ac1672b3-3f19-4411-bfa2-a42ce7409581": {
+    "doc_id": "ac1672b3-3f19-4411-bfa2-a42ce7409581",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T15:52:30.372488",
+    "metadata": {
+      "source_file": "uploads\\ac1672b3-3f19-4411-bfa2-a42ce7409581_Property_Insurance_Policy_Kateryna_Roienko.pdf"
+    },
+    "file_path": "data\\documents\\ac1672b3-3f19-4411-bfa2-a42ce7409581.json"
+  },
+  "a0775d02-2c3a-4d83-a32e-5b828c073ff1": {
+    "doc_id": "a0775d02-2c3a-4d83-a32e-5b828c073ff1",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T16:28:07.535127",
+    "metadata": {
+      "source_file": "uploads\\a0775d02-2c3a-4d83-a32e-5b828c073ff1_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\a0775d02-2c3a-4d83-a32e-5b828c073ff1.json"
+  },
+  "2338eabd-b1d0-471e-8b64-464f5af18d88": {
+    "doc_id": "2338eabd-b1d0-471e-8b64-464f5af18d88",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:06:52.199569",
+    "metadata": {
+      "source_file": "uploads\\2338eabd-b1d0-471e-8b64-464f5af18d88_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\2338eabd-b1d0-471e-8b64-464f5af18d88.json"
+  },
+  "ff24d5e7-528d-4ae3-ab52-63d697b5838a": {
+    "doc_id": "ff24d5e7-528d-4ae3-ab52-63d697b5838a",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:21:14.591521",
+    "metadata": {
+      "source_file": "uploads\\ff24d5e7-528d-4ae3-ab52-63d697b5838a_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\ff24d5e7-528d-4ae3-ab52-63d697b5838a.json"
+  },
+  "89465323-0e8a-4b57-a66f-9bc18666bba0": {
+    "doc_id": "89465323-0e8a-4b57-a66f-9bc18666bba0",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:27:47.949087",
+    "metadata": {
+      "source_file": "uploads\\89465323-0e8a-4b57-a66f-9bc18666bba0_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\89465323-0e8a-4b57-a66f-9bc18666bba0.json"
+  },
+  "f17ddc9e-4fc1-4478-8e6a-f8b0644fc706": {
+    "doc_id": "f17ddc9e-4fc1-4478-8e6a-f8b0644fc706",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:34:04.982887",
+    "metadata": {
+      "source_file": "uploads\\f17ddc9e-4fc1-4478-8e6a-f8b0644fc706_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\f17ddc9e-4fc1-4478-8e6a-f8b0644fc706.json"
+  },
+  "bd95daad-9211-4d98-9a18-98300b3878b1": {
+    "doc_id": "bd95daad-9211-4d98-9a18-98300b3878b1",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:35:53.114257",
+    "metadata": {
+      "source_file": "uploads\\bd95daad-9211-4d98-9a18-98300b3878b1_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\bd95daad-9211-4d98-9a18-98300b3878b1.json"
+  },
+  "ad37ae73-b4f2-40d9-aee5-f91e30452d60": {
+    "doc_id": "ad37ae73-b4f2-40d9-aee5-f91e30452d60",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:45:18.169486",
+    "metadata": {
+      "source_file": "uploads\\ad37ae73-b4f2-40d9-aee5-f91e30452d60_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\ad37ae73-b4f2-40d9-aee5-f91e30452d60.json"
+  },
+  "43257ce5-cc56-41d5-85b0-16a41f045d4f": {
+    "doc_id": "43257ce5-cc56-41d5-85b0-16a41f045d4f",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:48:28.557949",
+    "metadata": {
+      "source_file": "uploads\\43257ce5-cc56-41d5-85b0-16a41f045d4f_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\43257ce5-cc56-41d5-85b0-16a41f045d4f.json"
+  },
+  "acf80fa6-655a-4688-a4ab-6984440ebe59": {
+    "doc_id": "acf80fa6-655a-4688-a4ab-6984440ebe59",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:49:05.583412",
+    "metadata": {
+      "source_file": "uploads\\acf80fa6-655a-4688-a4ab-6984440ebe59_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\acf80fa6-655a-4688-a4ab-6984440ebe59.json"
+  },
+  "f1dffe37-3010-44c8-a0d8-dc992f38c648": {
+    "doc_id": "f1dffe37-3010-44c8-a0d8-dc992f38c648",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:51:19.813999",
+    "metadata": {
+      "source_file": "uploads\\f1dffe37-3010-44c8-a0d8-dc992f38c648_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\f1dffe37-3010-44c8-a0d8-dc992f38c648.json"
+  },
+  "9b4fefd7-318a-43c9-9778-bb890e617391": {
+    "doc_id": "9b4fefd7-318a-43c9-9778-bb890e617391",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:51:54.904438",
+    "metadata": {
+      "source_file": "uploads\\9b4fefd7-318a-43c9-9778-bb890e617391_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\9b4fefd7-318a-43c9-9778-bb890e617391.json"
+  },
+  "d49f9355-697e-4339-8208-73dce9ef49c4": {
+    "doc_id": "d49f9355-697e-4339-8208-73dce9ef49c4",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:56:17.248567",
+    "metadata": {
+      "source_file": "uploads\\d49f9355-697e-4339-8208-73dce9ef49c4_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\d49f9355-697e-4339-8208-73dce9ef49c4.json"
+  },
+  "c4c065d7-85a1-4f9d-92a0-79ffc58aa8da": {
+    "doc_id": "c4c065d7-85a1-4f9d-92a0-79ffc58aa8da",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T17:59:28.335517",
+    "metadata": {
+      "source_file": "uploads\\c4c065d7-85a1-4f9d-92a0-79ffc58aa8da_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\c4c065d7-85a1-4f9d-92a0-79ffc58aa8da.json"
+  },
+  "310c00bd-0d3d-4383-b63c-f4ba4934f227": {
+    "doc_id": "310c00bd-0d3d-4383-b63c-f4ba4934f227",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T18:02:51.853768",
+    "metadata": {
+      "source_file": "uploads\\310c00bd-0d3d-4383-b63c-f4ba4934f227_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\310c00bd-0d3d-4383-b63c-f4ba4934f227.json"
+  },
+  "29df0d3d-999e-4eae-8f4d-942aa69173b0": {
+    "doc_id": "29df0d3d-999e-4eae-8f4d-942aa69173b0",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T18:07:05.287197",
+    "metadata": {
+      "source_file": "uploads\\29df0d3d-999e-4eae-8f4d-942aa69173b0_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\29df0d3d-999e-4eae-8f4d-942aa69173b0.json"
+  },
+  "996d82bc-aad9-4d6d-971f-9994bb9ca55b": {
+    "doc_id": "996d82bc-aad9-4d6d-971f-9994bb9ca55b",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T18:08:37.921786",
+    "metadata": {
+      "source_file": "uploads\\996d82bc-aad9-4d6d-971f-9994bb9ca55b_Sachversicherungspolice_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\996d82bc-aad9-4d6d-971f-9994bb9ca55b.json"
+  },
+  "7ee533e2-1234-4538-bc49-026469895b43": {
+    "doc_id": "7ee533e2-1234-4538-bc49-026469895b43",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T18:09:37.008002",
+    "metadata": {
+      "source_file": "uploads\\7ee533e2-1234-4538-bc49-026469895b43_Sachversicherungspolice_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\7ee533e2-1234-4538-bc49-026469895b43.json"
+  },
+  "9b4b495e-683b-49e7-81cf-a4d787bc549b": {
+    "doc_id": "9b4b495e-683b-49e7-81cf-a4d787bc549b",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T18:20:19.971258",
+    "metadata": {
+      "source_file": "uploads\\9b4b495e-683b-49e7-81cf-a4d787bc549b_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\9b4b495e-683b-49e7-81cf-a4d787bc549b.json"
+  },
+  "ebf57092-dc26-42b5-a8c9-40c4bfeca27d": {
+    "doc_id": "ebf57092-dc26-42b5-a8c9-40c4bfeca27d",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T18:27:22.807391",
+    "metadata": {
+      "source_file": "uploads\\ebf57092-dc26-42b5-a8c9-40c4bfeca27d_Sachversicherungspolice_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\ebf57092-dc26-42b5-a8c9-40c4bfeca27d.json"
+  },
+  "278a4659-1fa2-4d32-bab5-e64678440fa3": {
+    "doc_id": "278a4659-1fa2-4d32-bab5-e64678440fa3",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T18:47:54.137975",
+    "metadata": {
+      "source_file": "uploads\\278a4659-1fa2-4d32-bab5-e64678440fa3_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\278a4659-1fa2-4d32-bab5-e64678440fa3.json"
+  },
+  "4ce13d15-079d-4a24-bbc5-0d7c0a4db774": {
+    "doc_id": "4ce13d15-079d-4a24-bbc5-0d7c0a4db774",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T19:23:28.710805",
+    "metadata": {
+      "source_file": "uploads\\4ce13d15-079d-4a24-bbc5-0d7c0a4db774_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\4ce13d15-079d-4a24-bbc5-0d7c0a4db774.json"
+  },
+  "e6a24fdd-eeb6-4ca2-bdf7-78eaf711f3cd": {
+    "doc_id": "e6a24fdd-eeb6-4ca2-bdf7-78eaf711f3cd",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T19:34:55.954792",
+    "metadata": {
+      "source_file": "uploads\\e6a24fdd-eeb6-4ca2-bdf7-78eaf711f3cd_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\e6a24fdd-eeb6-4ca2-bdf7-78eaf711f3cd.json"
+  },
+  "9c43289b-f9d0-4db2-be26-2f90f053d9e0": {
+    "doc_id": "9c43289b-f9d0-4db2-be26-2f90f053d9e0",
+    "num_chunks": 13,
+    "num_pages": 4,
+    "added_at": "2025-10-02T19:36:46.789240",
+    "metadata": {
+      "source_file": "uploads\\9c43289b-f9d0-4db2-be26-2f90f053d9e0_Arbeitsvertrag_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\9c43289b-f9d0-4db2-be26-2f90f053d9e0.json"
+  },
+  "1faff0ff-d293-4a28-9261-f1a25a307552": {
+    "doc_id": "1faff0ff-d293-4a28-9261-f1a25a307552",
+    "num_chunks": 10,
+    "num_pages": 3,
+    "added_at": "2025-10-02T19:51:33.035727",
+    "metadata": {
+      "source_file": "uploads\\1faff0ff-d293-4a28-9261-f1a25a307552_Sachversicherungspolice_Kateryna_Roienko_DE.pdf"
+    },
+    "file_path": "data\\documents\\1faff0ff-d293-4a28-9261-f1a25a307552.json"
+  }
+}
